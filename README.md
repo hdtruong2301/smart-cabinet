@@ -58,7 +58,7 @@ pip install RPi.GPIO adafruit-circuitpython-dht RPLCD
 
 ## ▶️ Chạy chương trình
 ```bash
-git clone https://github.com//smart-cabinet.git
+git clone https://github.com/hdtruong2301/smart-cabinet.git
 cd smart-cabinet
 source venv/bin/activate
 python main.py
